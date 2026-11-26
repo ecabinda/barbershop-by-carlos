@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://barbershopbycarlos.lu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barbershopbycarlos.lu/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barbershopbycarlos.lu/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barbershopbycarlos.lu/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://barbershopbycarlos.lu/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="lb" href="https://barbershopbycarlos.lu/?lang=lb" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
